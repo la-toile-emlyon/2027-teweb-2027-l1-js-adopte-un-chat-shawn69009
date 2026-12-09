@@ -1,3 +1,5 @@
+const { createElement } = require("react");
+
 const cats = [
   { name: "Billy", age: 3, isAdopted: false,
     picture: "https://placecats.com/300/300" },
@@ -14,3 +16,20 @@ const cats = [
 ];
 
 // Écris ton code sous cette ligne
+
+console.log(`${cats.length} chats à adopter.`);
+
+const cardsContainer = document.querySelector(".cards");
+// console.log(cardsContainer); OK
+
+const adoptedCount = document.querySelector("#adopted-count");
+// console.log(adoptedCount); OK
+
+function createCard(cat) {
+  const card= document.createElement("figure");
+  figure.classList.add("card");
+
+  const cardImg= document.createElement("img");
+  cardImg.classList.add("card-img");
+  
+}
